@@ -8,8 +8,8 @@ metadata:
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/name: mimir
     app.kubernetes.io/part-of: memberlist
-    app.kubernetes.io/version: 3.1.8
-    helm.sh/chart: mimir-distributed-6.1.1
+    app.kubernetes.io/version: 3.2.7
+    helm.sh/chart: mimir-distributed-6.2.3
   name: openshift-mimir-alertmanager
   namespace: openshift
 spec:
@@ -24,16 +24,16 @@ spec:
     metadata:
       annotations:
         bucketSecretVersion: '0'
-        checksum/alertmanager-fallback-config: f6d9464c7fee869f4ee429d88edc58fcad774f51ac327cb609b40d76fb3d3582
-        checksum/config: 77e796164b862ab223d25ea7539b947b17411511aa3f7355537f9dbe214138ec
+        checksum/alertmanager-fallback-config: 1a1b834f43c22fcb7acbb72d1afff82d7418f466ab41289869b5db6d4fdb2a50
+        checksum/config: 2ca903114401fa430b88a368208ccb427c1e8e829f12cdd3192a761d4848d625
       labels:
         app.kubernetes.io/component: alertmanager
         app.kubernetes.io/instance: openshift
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: mimir
         app.kubernetes.io/part-of: memberlist
-        app.kubernetes.io/version: 3.1.8
-        helm.sh/chart: mimir-distributed-6.1.1
+        app.kubernetes.io/version: 3.2.7
+        helm.sh/chart: mimir-distributed-6.2.3
       namespace: openshift
     spec:
       containers:
@@ -46,7 +46,7 @@ spec:
           envFrom:
             - secretRef:
                 name: openshift-bucket-secret
-          image: docker.io/grafana/mimir:3.1.8
+          image: docker.io/grafana/mimir:3.2.7
           imagePullPolicy: IfNotPresent
           livenessProbe: null
           name: alertmanager
