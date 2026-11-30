@@ -11,10 +11,10 @@ metadata:
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/name: mimir
     app.kubernetes.io/part-of: memberlist
-    app.kubernetes.io/version: 3.1.8
+    app.kubernetes.io/version: 3.2.7
     grafana.com/min-time-between-zones-downscale: 30m
     grafana.com/prepare-downscale: 'true'
-    helm.sh/chart: mimir-distributed-6.1.1
+    helm.sh/chart: mimir-distributed-6.2.3
     name: store-gateway-zone-a
     rollout-group: store-gateway
     zone: zone-a
@@ -35,15 +35,15 @@ spec:
     metadata:
       annotations:
         bucketSecretVersion: '0'
-        checksum/config: 20386c3404815f429c8585f60402f08cc64924d764fee14831ba44ce0e3cf422
+        checksum/config: 593a85496fb7533b72b2b8c9c36d484a3f0a6579fbae823934e0b8e512ddef01
       labels:
         app.kubernetes.io/component: store-gateway
         app.kubernetes.io/instance: extra-config
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: mimir
         app.kubernetes.io/part-of: memberlist
-        app.kubernetes.io/version: 3.1.8
-        helm.sh/chart: mimir-distributed-6.1.1
+        app.kubernetes.io/version: 3.2.7
+        helm.sh/chart: mimir-distributed-6.2.3
         name: store-gateway-zone-a
         rollout-group: store-gateway
         zone: zone-a
@@ -168,7 +168,6 @@ metadata:
   annotations:
     grafana.com/prepare-downscale-http-path: store-gateway/prepare-shutdown
     grafana.com/prepare-downscale-http-port: '8080'
-    grafana.com/rollout-downscale-leader: extra-config-mimir-store-gateway-zone-a
     rollout-max-unavailable: '50'
   labels:
     app.kubernetes.io/component: store-gateway
@@ -176,10 +175,10 @@ metadata:
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/name: mimir
     app.kubernetes.io/part-of: memberlist
-    app.kubernetes.io/version: 3.1.8
+    app.kubernetes.io/version: 3.2.7
     grafana.com/min-time-between-zones-downscale: 30m
     grafana.com/prepare-downscale: 'true'
-    helm.sh/chart: mimir-distributed-6.1.1
+    helm.sh/chart: mimir-distributed-6.2.3
     name: store-gateway-zone-b
     rollout-group: store-gateway
     zone: zone-b
@@ -200,15 +199,15 @@ spec:
     metadata:
       annotations:
         bucketSecretVersion: '0'
-        checksum/config: 20386c3404815f429c8585f60402f08cc64924d764fee14831ba44ce0e3cf422
+        checksum/config: 593a85496fb7533b72b2b8c9c36d484a3f0a6579fbae823934e0b8e512ddef01
       labels:
         app.kubernetes.io/component: store-gateway
         app.kubernetes.io/instance: extra-config
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: mimir
         app.kubernetes.io/part-of: memberlist
-        app.kubernetes.io/version: 3.1.8
-        helm.sh/chart: mimir-distributed-6.1.1
+        app.kubernetes.io/version: 3.2.7
+        helm.sh/chart: mimir-distributed-6.2.3
         name: store-gateway-zone-b
         rollout-group: store-gateway
         zone: zone-b
@@ -333,7 +332,6 @@ metadata:
   annotations:
     grafana.com/prepare-downscale-http-path: store-gateway/prepare-shutdown
     grafana.com/prepare-downscale-http-port: '8080'
-    grafana.com/rollout-downscale-leader: extra-config-mimir-store-gateway-zone-b
     rollout-max-unavailable: '50'
   labels:
     app.kubernetes.io/component: store-gateway
@@ -341,10 +339,10 @@ metadata:
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/name: mimir
     app.kubernetes.io/part-of: memberlist
-    app.kubernetes.io/version: 3.1.8
+    app.kubernetes.io/version: 3.2.7
     grafana.com/min-time-between-zones-downscale: 30m
     grafana.com/prepare-downscale: 'true'
-    helm.sh/chart: mimir-distributed-6.1.1
+    helm.sh/chart: mimir-distributed-6.2.3
     name: store-gateway-zone-c
     rollout-group: store-gateway
     zone: zone-c
@@ -365,15 +363,15 @@ spec:
     metadata:
       annotations:
         bucketSecretVersion: '0'
-        checksum/config: 20386c3404815f429c8585f60402f08cc64924d764fee14831ba44ce0e3cf422
+        checksum/config: 593a85496fb7533b72b2b8c9c36d484a3f0a6579fbae823934e0b8e512ddef01
       labels:
         app.kubernetes.io/component: store-gateway
         app.kubernetes.io/instance: extra-config
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: mimir
         app.kubernetes.io/part-of: memberlist
-        app.kubernetes.io/version: 3.1.8
-        helm.sh/chart: mimir-distributed-6.1.1
+        app.kubernetes.io/version: 3.2.7
+        helm.sh/chart: mimir-distributed-6.2.3
         name: store-gateway-zone-c
         rollout-group: store-gateway
         zone: zone-c
