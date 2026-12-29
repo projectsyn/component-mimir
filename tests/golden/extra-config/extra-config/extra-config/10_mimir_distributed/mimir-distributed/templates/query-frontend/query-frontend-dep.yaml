@@ -7,8 +7,8 @@ metadata:
     app.kubernetes.io/instance: extra-config
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/name: mimir
-    app.kubernetes.io/version: 3.1.8
-    helm.sh/chart: mimir-distributed-6.1.1
+    app.kubernetes.io/version: 3.2.8
+    helm.sh/chart: mimir-distributed-6.2.4
   name: extra-config-mimir-query-frontend
   namespace: extra-config
 spec:
@@ -27,14 +27,14 @@ spec:
     metadata:
       annotations:
         bucketSecretVersion: '0'
-        checksum/config: 20386c3404815f429c8585f60402f08cc64924d764fee14831ba44ce0e3cf422
+        checksum/config: 572fa588b49cabb02583c1c2e6b24bc9967fb0ae96eec568c9b177b31c667304
       labels:
         app.kubernetes.io/component: query-frontend
         app.kubernetes.io/instance: extra-config
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: mimir
-        app.kubernetes.io/version: 3.1.8
-        helm.sh/chart: mimir-distributed-6.1.1
+        app.kubernetes.io/version: 3.2.8
+        helm.sh/chart: mimir-distributed-6.2.4
       namespace: extra-config
     spec:
       containers:

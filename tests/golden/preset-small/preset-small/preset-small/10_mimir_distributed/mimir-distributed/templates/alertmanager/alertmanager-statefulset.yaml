@@ -8,8 +8,8 @@ metadata:
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/name: mimir
     app.kubernetes.io/part-of: memberlist
-    app.kubernetes.io/version: 3.1.8
-    helm.sh/chart: mimir-distributed-6.1.1
+    app.kubernetes.io/version: 3.2.8
+    helm.sh/chart: mimir-distributed-6.2.4
   name: preset-small-mimir-alertmanager
   namespace: preset-small
 spec:
@@ -24,16 +24,16 @@ spec:
     metadata:
       annotations:
         bucketSecretVersion: '0'
-        checksum/alertmanager-fallback-config: 7ade03b9643da42b2260d874c55fb16da9551d214ba11506ab8c965603edbe11
-        checksum/config: 5e32ef52178bd6b20aa621af373d1b71843eeae3de24a71ccbd809134a908266
+        checksum/alertmanager-fallback-config: 7ee9f4edb033678811e5e8ae980bc6ecd2f295297efe6c869acc6862c8d09dcf
+        checksum/config: cd99420ce06a0d8071aeae39e3564c2429e9dbbe2a35056057cd4f54bbcce9b0
       labels:
         app.kubernetes.io/component: alertmanager
         app.kubernetes.io/instance: preset-small
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: mimir
         app.kubernetes.io/part-of: memberlist
-        app.kubernetes.io/version: 3.1.8
-        helm.sh/chart: mimir-distributed-6.1.1
+        app.kubernetes.io/version: 3.2.8
+        helm.sh/chart: mimir-distributed-6.2.4
       namespace: preset-small
     spec:
       containers:
@@ -46,7 +46,7 @@ spec:
           envFrom:
             - secretRef:
                 name: preset-small-bucket-secret
-          image: docker.io/grafana/mimir:3.1.8
+          image: docker.io/grafana/mimir:3.2.8
           imagePullPolicy: IfNotPresent
           livenessProbe: null
           name: alertmanager
