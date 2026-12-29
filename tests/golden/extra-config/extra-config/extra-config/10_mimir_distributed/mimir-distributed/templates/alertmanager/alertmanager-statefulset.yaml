@@ -8,8 +8,8 @@ metadata:
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/name: mimir
     app.kubernetes.io/part-of: memberlist
-    app.kubernetes.io/version: 3.1.8
-    helm.sh/chart: mimir-distributed-6.1.1
+    app.kubernetes.io/version: 3.2.8
+    helm.sh/chart: mimir-distributed-6.2.4
   name: extra-config-mimir-alertmanager
   namespace: extra-config
 spec:
@@ -24,16 +24,16 @@ spec:
     metadata:
       annotations:
         bucketSecretVersion: '0'
-        checksum/alertmanager-fallback-config: 008b26d552d23635a381977365c690a57d4d37b14d7a51cbdab9daad94bc9285
-        checksum/config: 20386c3404815f429c8585f60402f08cc64924d764fee14831ba44ce0e3cf422
+        checksum/alertmanager-fallback-config: 277b20851ec2eaf1bb9c0cda1be514a59b366d32af8f1792b55ae35238770878
+        checksum/config: 572fa588b49cabb02583c1c2e6b24bc9967fb0ae96eec568c9b177b31c667304
       labels:
         app.kubernetes.io/component: alertmanager
         app.kubernetes.io/instance: extra-config
         app.kubernetes.io/managed-by: Helm
         app.kubernetes.io/name: mimir
         app.kubernetes.io/part-of: memberlist
-        app.kubernetes.io/version: 3.1.8
-        helm.sh/chart: mimir-distributed-6.1.1
+        app.kubernetes.io/version: 3.2.8
+        helm.sh/chart: mimir-distributed-6.2.4
       namespace: extra-config
     spec:
       containers:
